@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .Button {
+            width: 400px;
+            height: 400px;
+            border: 2px solid black;
+            background-color: red;
+            font-size: 20px;
+            text-align: justify;
+        }
+
+        nav {
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        button {
+            margin: 5px;
+            cursor: pointer;
+            background-color: black;
+            color: white;
+            border-radius: 10px;
+            font-size: 20px;
+        }
+
+        button:hover {
+            background-color: aqua;
+            color: grey;
+        }
+
+       
+
+        table,
+        td, th{
+            border: 1px solid black;
+            border-collapse: collapse;
+             margin: 0 auto; /* Aplica un margen superior de 0 y el "auto" reparte los mismos escpacios en el margen izquierdo y derecho. */
+        }
+
+        img {
+            margin: 20px;
+        }
+
+        #git,
+        #github {
+            display: none;
+        }
+
+        table td:first-child{
+            background-color: blue;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <button id="btn_inicio">Inicio</button>
+            <button id="btn_git">Git</button>
+            <button id="btn_github">GitHub</button>
+        </nav>
+    </header>
+
+    <section id="inicio">
+        <table>
+            <tr>
+                <td>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSE9yl6D6OEj6ZkGJCqi3RaRnROvZw8J5R0mg&s"
+                        alt="Logo Git">
+                </td>
+            </tr>
+        </table>
+    </section>
+
+    <section id="git">
+        <h1><u>Git</u></h1>
+
+        <p>
+            Git es un sistema de control de versiones distribuido. En términos sencillos,
+            es un programa que registra todos los cambios realizados en el código de un proyecto
+            a lo largo del tiempo, permitiendo recuperar versiones anteriores, comparar estados
+            y colaborar con otras personas de forma segura y ordenada.
+        </p>
+
+        <h2><strong>¿Para qué sirve?</strong></h2>
+
+        <ul>
+            <li>
+                <strong>Historial de cambios:</strong> Funciona como una "máquina del tiempo".
+                Si modificas algo y el proyecto deja de funcionar, puedes volver fácilmente
+                a una versión anterior estable.
+            </li>
+
+            <li>
+                <strong>Trabajo colaborativo:</strong> Permite que varios programadores
+                trabajen en el mismo archivo al mismo tiempo sin sobrescribir el trabajo de los demás.
+            </li>
+
+            <li>
+                <strong>Ramas (Branches):</strong> Permite crear "copias aisladas" del código
+                para experimentar, añadir nuevas funciones o corregir errores sin alterar
+                la versión principal.
+            </li>
+        </ul>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Comandos</th>
+                    <th>Descripcion</th>
+                </tr>
+            </thead>
+            <tbody>
+                 <tr>
+                    <td>git init</td>
+                    <td>Inicia el repositorio creando una carpeta oculta llamada ".git".</td>
+                </tr>
+
+            <tr>
+                <td>
+                    git config user.name <br>
+                    git config user.name "Agustin"
+                </td>
+                <td>
+                    Muestra el nombre de usuario actual. <br>
+                    Registra el nuevo nombre de usuario.
+                </td>
+                <tr>
+                    <td>git config user.email <br>
+                    git config user.mail "estebanaquino@eetp614santotome.edu.ar <br></td>
+                    <td>Es para visualizar el email que esta actualmente. Configura el nuevo email <br> </td>
+            </tr>
+            </tr>
+        </table>
+    </tbody>
+               
+    </section>
+
+    <section id="github">
+        <h1><u>GitHub</u></h1>
+
+        <p>
+            GitHub es una plataforma en la nube y red social para desarrolladores donde se almacena
+            y comparte código fuente. Funciona como un portafolio digital y una herramienta
+            colaborativa que permite gestionar versiones de proyectos de software, realizar copias
+            de seguridad y trabajar en equipo de forma remota.
+        </p>
+
+        <ul>
+            <li>
+                <strong>Control de versiones con Git:</strong>
+                GitHub utiliza el sistema Git. Esto significa que funciona como una "máquina del tiempo"
+                para tus archivos: registra cada modificación realizada, permitiendo volver a versiones
+                anteriores, comparar cambios y crear diferentes ramas de desarrollo para probar nuevas
+                ideas sin dañar el proyecto original.
+            </li>
+        </ul>
+    </section>
+
+    <script>
+        const boton_inicio = document.getElementById("btn_inicio");
+        const boton_git = document.getElementById("btn_git");
+        const boton_github = document.getElementById("btn_github");
+
+        const contenido_inicio = document.getElementById("inicio");
+        const contenido_git = document.getElementById("git");
+        const contenido_github = document.getElementById("github");
+
+        boton_inicio.addEventListener("click", function () {
+            contenido_inicio.style.display = "block";
+            contenido_git.style.display = "none";
+            contenido_github.style.display = "none";
+        });
+
+        boton_git.addEventListener("click", function () {
+            contenido_inicio.style.display = "none";
+            contenido_git.style.display = "block";
+            contenido_github.style.display = "none";
+        });
+
+        boton_github.addEventListener("click", function () {
+            contenido_inicio.style.display = "none";
+            contenido_git.style.display = "none";
+            contenido_github.style.display = "block";
+        });
+    </script>
+</body>
+
+</html>
